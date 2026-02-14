@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web-LLM Web Worker Deployment</title>
+    <link rel="stylesheet" href="/src/ui/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>Web-LLM Web Worker Chat</h1>
+      <p class="subtitle">LLM inference runs in a Web Worker &mdash; the UI stays responsive.</p>
+
+      <div id="progress-container">
+        <p id="progress-label">Click "Initialize" to load the model.</p>
+        <div id="progress-bar-track">
+          <div id="progress-bar-fill"></div>
+        </div>
+      </div>
+
+      <div id="controls">
+        <select id="model-select"></select>
+        <button id="init-btn">Initialize</button>
+      </div>
+
+      <div id="chat-container">
+        <div id="messages"></div>
+        <div id="input-row">
+          <textarea id="user-input" placeholder="Type a message..." rows="2" disabled></textarea>
+          <button id="send-btn" disabled>Send</button>
+        </div>
+      </div>
+
+      <div id="stats"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
